@@ -8,25 +8,41 @@ In order for this application to properly function there are a few expectation i
 
 **On Success**
 
+**(WIP)** _Documentation coming soon_
+
 **On Failure**
+
+**(WIP)** _Documentation coming soon_
 
 ### Update Request
 
 **On Success**
 
+**(WIP)** _Documentation coming soon_
+
 **On Failure**
+
+**(WIP)** _Documentation coming soon_
 
 ### Delete Request
 
 **On Success**
 
+**(WIP)** _Documentation coming soon_
+
 **On Failure**
+
+**(WIP)** _Documentation coming soon_
 
 ### Index Request
 
 **On Success**
 
+**(WIP)** _Documentation coming soon_
+
 **On Failure**
+
+**(WIP)** _Documentation coming soon_
 
 ### Show Request
 A HTTP request to get data for a specific resource entry ex. A book
