@@ -37,7 +37,7 @@ ex. `http://localhost:3000/users/1`
 
 **On Success**
 
-```json
+```javascript
 {
   data: {
     id: ...,
@@ -48,7 +48,7 @@ ex. `http://localhost:3000/users/1`
 ```
 **On Failure**
 
-```json
+```javascript
 {
    header: ...,
    body: {
