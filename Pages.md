@@ -9,7 +9,6 @@
 ### Uploading and Manipulating Images
 
 ![screenshot 20](https://cloud.githubusercontent.com/assets/3317231/19921076/8419c3b8-a099-11e6-8ec9-4194d0969546.png)
-![screenshot 21](https://cloud.githubusercontent.com/assets/3317231/19921077/84f10562-a099-11e6-91e6-11bcb11e6cab.png)
 ![screenshot 22](https://cloud.githubusercontent.com/assets/3317231/19921080/86b1e8b2-a099-11e6-91ad-bf479607719a.png)
 ![screenshot 23](https://cloud.githubusercontent.com/assets/3317231/19921081/89bf3b7c-a099-11e6-85ad-71bb8ea007aa.png)
 ![screenshot 24](https://cloud.githubusercontent.com/assets/3317231/19921087/8ec9975c-a099-11e6-8a55-deb61a50084e.png)
