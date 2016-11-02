@@ -7,7 +7,7 @@ This App uses JWT (JSON Web Tokens) for Authentication. When an initial login re
 The response from a valid login request should also have a user object in the response which contains at least the `name` and `email` of the user that was just logged in. This is used for displaying the user's name in the app and for getting a gravatar image for them.
 
 ## Login Page
-![Login Page](![login](https://cloud.githubusercontent.com/assets/3317231/19920832/44d71468-a098-11e6-9a0a-7408c6bf37d7.PNG))
+![Login Page](https://cloud.githubusercontent.com/assets/3317231/19920832/44d71468-a098-11e6-9a0a-7408c6bf37d7.PNG)
 
 ## Forgot Password Page
 ![forgot-password](https://cloud.githubusercontent.com/assets/3317231/19920867/71684a42-a098-11e6-9a2c-8680aa2b8da0.PNG)
